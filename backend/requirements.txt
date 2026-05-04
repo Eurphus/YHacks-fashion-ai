@@ -18,7 +18,7 @@ imageio>=2.36.0
 imageio-ffmpeg>=0.5.1
 
 # Image processing (per-frame AI stub)
-Pillow>=11.0.0
+Pillow>=12.2.0
 
 # Numerical arrays (frame representation)
 numpy>=1.26.0
