@@ -44,7 +44,7 @@ decord==0.6.0
 deepspeed==0.16.5
 defusedxml==0.7.1
 -e git+https://github.com/facebookresearch/detectron2@400a49c1ec11a18dd25aea3910507bc3bcd15794#egg=detectron2
-diffusers==0.32.2
+diffusers==0.38.0
 dill==0.3.8
 distro
 docker-pycreds==0.4.0
