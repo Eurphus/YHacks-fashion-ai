@@ -19,7 +19,7 @@ attrs==25.3.0
 av==12.0.0
 babel==2.17.0
 beautifulsoup4==4.13.3
-bleach==6.2.0
+bleach==6.4.0
 boltons
 Brotli
 cd-fvd==0.1.1
